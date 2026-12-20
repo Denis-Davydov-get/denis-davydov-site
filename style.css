@@ -637,6 +637,86 @@ a {
   min-height: 120px;
 }
 
+.form__input--invalid,
+.form__input--invalid:focus {
+  border-color: #dc2626;
+}
+
+.form__error {
+  display: none;
+  font-size: 13px;
+  line-height: 1.4;
+  color: #dc2626;
+}
+
+.form__error:not(:empty) {
+  display: block;
+}
+
+/* Ловушки для ботов: не видны пользователю */
+.form__hp {
+  position: absolute !important;
+  left: -9999px !important;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* Капча */
+.captcha {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.captcha__question {
+  flex: 0 0 auto;
+  min-width: 104px;
+  text-align: center;
+  font-size: 18px;
+  font-weight: 700;
+  color: #111827;
+  background: #eef2ff;
+  border: 1px solid #dbeafe;
+  border-radius: 8px;
+  padding: 11px 14px;
+  user-select: none;
+  letter-spacing: 0.02em;
+}
+
+.captcha__input {
+  flex: 0 0 auto;
+  width: 110px;
+  text-align: center;
+}
+
+.captcha__refresh {
+  flex: 0 0 auto;
+  width: 46px;
+  height: 46px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  background: #ffffff;
+  color: #374151;
+  font-size: 22px;
+  line-height: 1;
+  cursor: pointer;
+  transition: border-color 0.2s, color 0.2s;
+}
+
+.captcha__refresh:hover {
+  border-color: #0f62fe;
+  color: #0f62fe;
+}
+
+.form__note {
+  font-size: 12px;
+  color: #6b7280;
+  text-align: center;
+}
+
 .form-success {
   background: #ecfdf5;
   color: #065f46;
