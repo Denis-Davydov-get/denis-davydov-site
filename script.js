@@ -4,13 +4,15 @@ const nav = document.querySelector('.nav');
 
 if (burger && nav) {
   burger.addEventListener('click', () => {
-    nav.classList.toggle('open');
+    const isOpen = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', String(isOpen));
   });
 
   // Закрывать меню при клике на ссылку
   document.querySelectorAll('.nav a').forEach(link => {
     link.addEventListener('click', () => {
       nav.classList.remove('open');
+      burger.setAttribute('aria-expanded', 'false');
     });
   });
 }

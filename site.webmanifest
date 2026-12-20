@@ -1,10 +1,10 @@
 {
-  "name": "Денис Давыдов — контекстная реклама и веб-аналитика",
-  "short_name": "Денис Давыдов",
+  "name": "Реклама и аналитика — контекстная реклама и веб-аналитика",
+  "short_name": "Реклама и аналитика",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#ffffff",
-  "theme_color": "#0f62fe",
+  "background_color": "#eef2f7",
+  "theme_color": "#2a5cdd",
   "icons": [
     { "src": "/favicon-32x32.png", "sizes": "32x32", "type": "image/png" },
     { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
