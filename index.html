@@ -37,7 +37,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=20261220">
 
   <script type="application/ld+json">
   {
@@ -294,9 +294,8 @@
         <h2 class="section-title">Обсудить проект</h2>
         <p class="contacts__subtitle">Напишите, чем занимается ваш бизнес, какой бюджет на рекламу и какая цель (лиды, продажи, трафик). Я отвечу в течение дня.</p>
         <form id="contactForm" class="contacts__form" novalidate>
-          <!-- Ловушки для ботов: реальные пользователи эти поля не видят -->
-          <div class="form__hp" aria-hidden="true">
-            <label for="hpField">Не заполняйте это поле</label>
+          <!-- Ловушки для ботов: скрыты от пользователей (не зависят от CSS) -->
+          <div class="form__hp" hidden aria-hidden="true" style="display:none !important">
             <input type="text" id="hpField" name="_honey" tabindex="-1" autocomplete="off">
             <input type="text" name="website" tabindex="-1" autocomplete="off">
           </div>
@@ -371,7 +370,7 @@
     </div>
   </footer>
 
-  <script src="script.js"></script>
+  <script src="script.js?v=20261220"></script>
 
   <!-- Yandex.Metrika counter -->
   <script type="text/javascript">
