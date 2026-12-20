@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>404 — Страница не найдена | Денис Давыдов</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#0f62fe">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon-32x32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    .notfound {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 40px 20px;
+      background: linear-gradient(180deg, #f8fafc 0%, #ffffff 100%);
+    }
+    .notfound__code {
+      font-size: 110px;
+      font-weight: 700;
+      line-height: 1;
+      color: #0f62fe;
+      letter-spacing: -0.04em;
+      margin-bottom: 12px;
+    }
+    .notfound__title {
+      font-size: 28px;
+      font-weight: 700;
+      color: #111827;
+      margin-bottom: 12px;
+    }
+    .notfound__text {
+      font-size: 17px;
+      color: #6b7280;
+      max-width: 480px;
+      margin: 0 auto 32px;
+    }
+    .notfound__actions {
+      display: flex;
+      gap: 14px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    @media (max-width: 480px) {
+      .notfound__code { font-size: 84px; }
+      .notfound__title { font-size: 23px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="notfound">
+    <div class="container">
+      <div class="notfound__code">404</div>
+      <h1 class="notfound__title">Страница не найдена</h1>
+      <p class="notfound__text">Возможно, ссылка устарела или в адресе опечатка. Вернитесь на главную — там всё о контекстной рекламе, аналитике и моих кейсах.</p>
+      <div class="notfound__actions">
+        <a href="/" class="btn btn--primary">На главную</a>
+        <a href="/#contacts" class="btn btn--outline">Связаться со мной</a>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
