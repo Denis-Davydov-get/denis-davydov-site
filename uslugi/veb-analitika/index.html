@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Веб-аналитика: Метрика, GA4, цели и отчёты — от 20 000 ₽</title>
+  <meta name="description" content="Настройка веб-аналитики: Яндекс Метрика, GA4, цели, события, электронная коммерция, UTM и отчёты в Power BI. Стоимость от 20 000 ₽.">
+  <meta name="theme-color" content="#eef2f7">
+  <link rel="canonical" href="https://denis-davidov.ru/uslugi/veb-analitika/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:site_name" content="Реклама и аналитика">
+  <meta property="og:title" content="Веб-аналитика">
+  <meta property="og:description" content="Настройка веб-аналитики: Яндекс Метрика, GA4, цели, события, электронная коммерция, UTM и отчёты в Power BI. Стоимость от 20 000 ₽.">
+  <meta property="og:url" content="https://denis-davidov.ru/uslugi/veb-analitika/">
+  <meta property="og:image" content="https://denis-davidov.ru/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/png">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Веб-аналитика">
+  <meta name="twitter:description" content="Настройка веб-аналитики: Яндекс Метрика, GA4, цели, события, электронная коммерция, UTM и отчёты в Power BI. Стоимость от 20 000 ₽.">
+  <meta name="twitter:image" content="https://denis-davidov.ru/og-image.png">
+
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon-32x32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css?v=20261221a">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "name": "Веб-аналитика",
+      "description": "Настройка веб-аналитики: Яндекс Метрика, GA4, цели, события, электронная коммерция, UTM и отчёты в Power BI. Стоимость от 20 000 ₽.",
+      "url": "https://denis-davidov.ru/uslugi/veb-analitika/",
+      "provider": {
+        "@type": "ProfessionalService",
+        "name": "Реклама и аналитика",
+        "url": "https://denis-davidov.ru/"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "Россия"
+      },
+      "offers": {
+        "@type": "Offer",
+        "priceCurrency": "RUB",
+        "price": "20000",
+        "url": "https://denis-davidov.ru/uslugi/veb-analitika/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Главная",
+          "item": "https://denis-davidov.ru/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Услуги",
+          "item": "https://denis-davidov.ru/uslugi/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Метрика или GA4?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Для российского рынка чаще достаточно Метрики. GA4 — если есть зарубежный трафик или нужна интеграция с Google-сервисами. Можно настроить обе."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Нужен ли Google Tag Manager?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Для сложных событий и нескольких счётчиков — да. Для простых целей можно обойтись без него."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Кто делает дашборд?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Я, в Power BI. Передаю доступ и инструкцию по обновлению."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Проверяете ли корректность данных?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Да, тестирую события и сверяю заявки с CRM."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Можно настроить без разработчика?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Часть событий — да. Для сложных изменений на сайте нужен доступ к коду или CMS."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a href="/" class="logo" aria-label="Реклама и аналитика — на главную">
+        <span class="logo__mark" aria-hidden="true">
+  <svg viewBox="0 0 24 24" width="22" height="22" fill="none">
+    <rect x="4" y="13" width="3.4" height="6" rx="1" fill="#93c5fd"/>
+    <rect x="10.3" y="9" width="3.4" height="10" rx="1" fill="#dbeafe"/>
+    <rect x="16.6" y="4" width="3.4" height="15" rx="1" fill="#ffffff"/>
+    <circle cx="18.3" cy="4.6" r="1.9" fill="#fbbf24"/>
+  </svg>
+</span>
+        <span class="logo__text">
+          <span class="logo__name">Реклама и аналитика</span>
+          <span class="logo__sub">Яндекс Директ · веб-аналитика</span>
+        </span>
+      </a>
+
+      <nav class="nav" id="nav">
+        <a href="/uslugi/" class="is-active">Услуги</a>
+        <a href="/#prices">Цены</a>
+        <a href="/cases/">Кейсы</a>
+        <a href="/blog/">Блог</a>
+        <a href="/#about">Обо мне</a>
+        <a href="/#contacts">Контакты</a>
+      </nav>
+
+      <div class="header__actions">
+        <a href="tel:+79163929781" class="header__phone">+7 (916) 392-97-81</a>
+        <a href="/#contacts" class="btn btn--primary btn--sm header__cta">Написать</a>
+        <button class="burger" aria-label="Открыть меню" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="Хлебные крошки"><a href="/">Главная</a><span class="breadcrumbs__sep">/</span><a href="/uslugi/">Услуги</a><span class="breadcrumbs__sep">/</span><span aria-current="page">Веб-аналитика</span></nav>
+      <div class="page-hero__grid">
+        <div class="page-hero__main">
+          <span class="eyebrow">Услуга</span>
+          <h1 class="page-hero__title">Веб-аналитика</h1>
+          <p class="page-hero__lead">Настраиваю аналитику так, чтобы было видно не «трафик», а заявки, продажи и источники. Цели, события, электронная коммерция, UTM и понятные отчёты для принятия решений.</p>
+          <div class="page-hero__actions">
+            <a href="/#contacts" class="btn btn--primary">Обсудить проект <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
+            <a href="https://t.me/Denis_Davidov" class="btn btn--outline" target="_blank" rel="noopener">Написать в Telegram</a>
+          </div>
+        </div>
+        <aside class="page-hero__aside">
+          <div class="price-box">
+            <span class="price-box__label">Стоимость</span>
+            <div class="price-box__value">от 20 000 ₽</div>
+            <p class="price-box__note">Срок — 5–10 рабочих дней. Стоимость зависит от количества событий и сложности сайта.</p>
+            <a href="/#contacts" class="btn btn--primary btn--full">Получить смету</a>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="block-head">
+        <span class="eyebrow">Кому подходит</span>
+        <h2 class="block-title">Когда эта услуга нужна</h2>
+      </div>
+      <ul class="check-grid">
+        <li>В Метрике нет целей или они настроены формально.</li><li>Отчёты не сходятся с CRM и данными отдела продаж.</li><li>Непонятно, какой канал приносит продажи, а какой — только клики.</li><li>Нужен дашборд для собственника или руководителя.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="block-head">
+        <span class="eyebrow">Состав работ</span>
+        <h2 class="block-title">Что входит</h2>
+        <p class="block-subtitle">Объём фиксируем до старта — без «сюрпризов» в процессе.</p>
+      </div>
+      <ul class="check-grid check-grid--two">
+        <li>Аудит текущей аналитики и сбора данных.</li><li>ТЗ на события и цели под бизнес-модель.</li><li>Настройка Яндекс Метрики или GA4.</li><li>Электронная коммерция и ecommerce-события.</li><li>UTM-разметка и контроль источников.</li><li>Фильтры, сегменты и отчёты.</li><li>Дашборд в Power BI.</li><li>Инструкция и обучение работе с отчётами.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="block-head">
+        <span class="eyebrow">Процесс</span>
+        <h2 class="block-title">Как проходит работа</h2>
+      </div>
+      <div class="steps">
+                <div class="step">
+          <span class="step__num">01</span>
+          <h3>Аудит</h3>
+          <p>Смотрю сайт, счётчики, цели и текущие отчёты.</p>
+        </div>        <div class="step">
+          <span class="step__num">02</span>
+          <h3>ТЗ</h3>
+          <p>Описываю события и цели, согласуем список.</p>
+        </div>        <div class="step">
+          <span class="step__num">03</span>
+          <h3>Настройка</h3>
+          <p>Метрика/GA4, события, ecommerce, UTM.</p>
+        </div>        <div class="step">
+          <span class="step__num">04</span>
+          <h3>Проверка</h3>
+          <p>Тестирую события и сверяю данные с CRM.</p>
+        </div>        <div class="step">
+          <span class="step__num">05</span>
+          <h3>Дашборд</h3>
+          <p>Собираю отчёт в Power BI и передаю инструкцию.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="block-head">
+        <span class="eyebrow">Вопросы</span>
+        <h2 class="block-title">Частые вопросы</h2>
+      </div>
+            <div class="faq">
+        <details class="faq__item">
+          <summary>Метрика или GA4?</summary>
+          <div class="faq__answer"><p>Для российского рынка чаще достаточно Метрики. GA4 — если есть зарубежный трафик или нужна интеграция с Google-сервисами. Можно настроить обе.</p></div>
+        </details>
+        <details class="faq__item">
+          <summary>Нужен ли Google Tag Manager?</summary>
+          <div class="faq__answer"><p>Для сложных событий и нескольких счётчиков — да. Для простых целей можно обойтись без него.</p></div>
+        </details>
+        <details class="faq__item">
+          <summary>Кто делает дашборд?</summary>
+          <div class="faq__answer"><p>Я, в Power BI. Передаю доступ и инструкцию по обновлению.</p></div>
+        </details>
+        <details class="faq__item">
+          <summary>Проверяете ли корректность данных?</summary>
+          <div class="faq__answer"><p>Да, тестирую события и сверяю заявки с CRM.</p></div>
+        </details>
+        <details class="faq__item">
+          <summary>Можно настроить без разработчика?</summary>
+          <div class="faq__answer"><p>Часть событий — да. Для сложных изменений на сайте нужен доступ к коду или CMS.</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="page-cta">
+        <div class="page-cta__text">
+          <span class="eyebrow eyebrow--light">Следующий шаг</span>
+          <h2>Обсудим ваш проект?</h2>
+          <p>Посмотрю рекламу, сайт и аналитику — покажу, где теряются заявки, и предложу план действий.</p>
+        </div>
+        <div class="page-cta__actions">
+          <a href="/#contacts" class="btn btn--white">
+            Обсудить проект
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg>
+          </a>
+          <a href="https://t.me/Denis_Davidov" class="btn btn--outline-light" target="_blank" rel="noopener">Написать в Telegram</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="related">
+        <h2 class="block-title">Смотрите также</h2>
+        <div class="related__grid">
+        <a class="related-card" href="/uslugi/skvoznaya-analitika/">
+          <span class="related-card__title">Сквозная аналитика</span>
+          <span class="related-card__desc">Связка рекламы, сайта и CRM.</span>
+          <span class="related-card__arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></span>
+        </a>
+        <a class="related-card" href="/uslugi/audit-reklamy/">
+          <span class="related-card__title">Аудит рекламы и аналитики</span>
+          <span class="related-card__desc">Проверка текущих кампаний и отчётов.</span>
+          <span class="related-card__arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></span>
+        </a>
+        <a class="related-card" href="/blog/skvoznaya-analitika-roistat-amocrm/">
+          <span class="related-card__title">Как настроить сквозную аналитику</span>
+          <span class="related-card__desc">Пошаговый разбор Roistat + amoCRM.</span>
+          <span class="related-card__arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></span>
+        </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="/" class="logo logo--footer" aria-label="Реклама и аналитика — наверх">
+          <span class="logo__mark" aria-hidden="true">
+  <svg viewBox="0 0 24 24" width="22" height="22" fill="none">
+    <rect x="4" y="13" width="3.4" height="6" rx="1" fill="#93c5fd"/>
+    <rect x="10.3" y="9" width="3.4" height="10" rx="1" fill="#dbeafe"/>
+    <rect x="16.6" y="4" width="3.4" height="15" rx="1" fill="#ffffff"/>
+    <circle cx="18.3" cy="4.6" r="1.9" fill="#fbbf24"/>
+  </svg>
+</span>
+          <span class="logo__text">
+            <span class="logo__name">Реклама и аналитика</span>
+            <span class="logo__sub">Яндекс Директ · веб-аналитика</span>
+          </span>
+        </a>
+        <p>Контекстная реклама, веб-аналитика и сквозная аналитика для B2B и B2C.</p>
+      </div>
+      <div class="footer__nav">
+        <div class="footer__title">Разделы</div>
+        <a href="/uslugi/">Услуги</a>
+        <a href="/#prices">Цены</a>
+        <a href="/cases/">Кейсы</a>
+        <a href="/blog/">Блог</a>
+        <a href="/#certs">Сертификаты</a>
+        <a href="/#contacts">Контакты</a>
+      </div>
+      <div class="footer__social">
+        <div class="footer__title">Связь</div>
+        <a href="https://t.me/Denis_Davidov" target="_blank" rel="noopener">Telegram</a>
+        <a href="https://github.com/Denis-Davydov-get" target="_blank" rel="noopener">GitHub</a>
+        <a href="mailto:slim2001.88@mail.ru">slim2001.88@mail.ru</a>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <span>© 2026 Реклама и аналитика</span>
+      <span>denis-davidov.ru</span>
+    </div>
+  </footer>
+
+  <script src="/script.js?v=20261221a"></script>
+
+  <!-- Yandex.Metrika counter -->
+  <script type="text/javascript">
+      (function(m,e,t,r,i,k,a){
+          m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+          m[i].l=1*new Date();
+          for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+          k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+      })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=115221280', 'ym');
+
+      ym(115221280, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+  </script>
+  <noscript><div><img src="https://mc.yandex.ru/watch/115221280" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+  <!-- /Yandex.Metrika counter -->
+</body>
+</html>
