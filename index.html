@@ -33,10 +33,9 @@
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=20261221a">
+  <link rel="preload" href="/fonts/inter-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css?v=20261224a">
 
   <script type="application/ld+json">
   {
@@ -751,7 +750,7 @@
         <span class="eyebrow">Связь</span>
         <h2 class="section-title section-title--left">Обсудить проект</h2>
         <p class="contacts__subtitle">Напишите, чем занимается ваш бизнес, какой бюджет на рекламу и какая цель (лиды, продажи, трафик). Я отвечу в течение дня.</p>
-        <form id="contactForm" class="contacts__form" novalidate>
+        <form id="contactForm" class="contacts__form ym-hide-content" novalidate>
           <!-- Ловушки для ботов: скрыты от пользователей (не зависят от CSS) -->
           <div class="form__hp" hidden aria-hidden="true" style="display:none !important">
             <input type="text" id="hpField" name="_honey" tabindex="-1" autocomplete="off">
@@ -759,35 +758,49 @@
           </div>
           <div class="form__group">
             <label class="form__label" for="formName">Имя</label>
-            <input type="text" class="form__input" id="formName" name="name" placeholder="Иван" required minlength="2" maxlength="60" autocomplete="name">
+            <input type="text" class="form__input ym-disable-keys" id="formName" name="name" placeholder="Иван" required minlength="2" maxlength="60" autocomplete="name">
             <span class="form__error" id="errorName" role="alert"></span>
           </div>
           <div class="form__group">
             <label class="form__label" for="formEmail">Email или Telegram</label>
-            <input type="text" class="form__input" id="formEmail" name="email" placeholder="ivan@mail.ru или @ivan" required maxlength="80">
+            <input type="text" class="form__input ym-disable-keys" id="formEmail" name="email" placeholder="ivan@mail.ru или @ivan" required maxlength="80">
             <span class="form__error" id="errorEmail" role="alert"></span>
           </div>
           <div class="form__group">
             <label class="form__label" for="formBusiness">Сфера бизнеса</label>
-            <input type="text" class="form__input" id="formBusiness" name="business" placeholder="Интернет-магазин, услуги, производство и т.д." required minlength="2" maxlength="100">
+            <input type="text" class="form__input ym-disable-keys" id="formBusiness" name="business" placeholder="Интернет-магазин, услуги, производство и т.д." required minlength="2" maxlength="100">
             <span class="form__error" id="errorBusiness" role="alert"></span>
           </div>
           <div class="form__group">
             <label class="form__label" for="formMessage">Сообщение</label>
-            <textarea class="form__textarea" id="formMessage" name="message" rows="4" placeholder="Расскажите о задаче…" required minlength="10" maxlength="2000"></textarea>
+            <textarea class="form__textarea ym-disable-keys" id="formMessage" name="message" rows="4" placeholder="Расскажите о задаче…" required minlength="10" maxlength="2000"></textarea>
             <span class="form__error" id="errorMessage" role="alert"></span>
           </div>
           <div class="form__group">
             <label class="form__label" for="formCaptcha">Проверка на робота</label>
             <div class="captcha">
               <span class="captcha__question" id="captchaQuestion" aria-live="polite">…</span>
-              <input type="text" inputmode="numeric" pattern="[0-9]*" class="form__input captcha__input" id="formCaptcha" placeholder="Ответ" required maxlength="3" autocomplete="off" aria-label="Ответ на пример">
+              <input type="text" inputmode="numeric" pattern="[0-9]*" class="form__input captcha__input ym-disable-keys" id="formCaptcha" placeholder="Ответ" required maxlength="3" autocomplete="off" aria-label="Ответ на пример">
               <button type="button" class="captcha__refresh" id="captchaRefresh" aria-label="Другой пример" title="Другой пример">↻</button>
             </div>
             <span class="form__error" id="errorCaptcha" role="alert"></span>
           </div>
+          <div class="form__group form__group--consent">
+            <label class="form__check" for="formConsent">
+              <input type="checkbox" id="formConsent" name="consent" required aria-describedby="errorConsent">
+              <span>Я даю <a href="/consent/#pd" target="_blank" rel="noopener">согласие на обработку персональных данных</a> для ответа на заявку и ознакомлен(а) с <a href="/privacy/" target="_blank" rel="noopener">Политикой обработки персональных данных</a>.</span>
+            </label>
+            <span class="form__error" id="errorConsent" role="alert"></span>
+          </div>
+          <div class="form__group form__group--consent">
+            <label class="form__check" for="formCrossBorder">
+              <input type="checkbox" id="formCrossBorder" name="crossborder" required aria-describedby="errorCrossBorder">
+              <span>Даю <a href="/consent/#crossborder" target="_blank" rel="noopener">согласие на трансграничную передачу</a> данных в США через сервис FormSubmit (FormSubmit.co) для доставки заявки на почту.</span>
+            </label>
+            <span class="form__error" id="errorCrossBorder" role="alert"></span>
+          </div>
           <button type="submit" class="btn btn--primary btn--full">Отправить заявку</button>
-          <p class="form__note">Данные используются только для ответа на вашу заявку.</p>
+          <p class="form__note">Данные используются только для ответа на вашу заявку. Подробнее — в <a href="/privacy/" target="_blank" rel="noopener">Политике обработки персональных данных</a>.</p>
         </form>
         <div id="formError" class="form-error" style="display:none;" role="alert"></div>
         <div id="formSuccess" class="form-success" style="display:none;" role="status">
@@ -889,22 +902,26 @@
       <span>© 2026 Реклама и аналитика</span>
       <span>denis-davidov.ru</span>
     </div>
+    <div class="container footer__legal">
+      <a href="/privacy/">Политика обработки персональных данных</a>
+      <a href="/consent/">Согласие на обработку ПД</a>
+      <a href="/cookie/">Политика cookie</a>
+      <button type="button" class="footer__link-btn" data-cookie-reset>Настройки cookie</button>
+    </div>
   </footer>
 
-  <script src="script.js?v=20261221a"></script>
+  <div id="cookieBanner" class="cookie-banner" role="region" aria-label="Использование cookie" hidden>
+    <div class="container cookie-banner__inner">
+      <p class="cookie-banner__text">
+        Сайт использует cookie и Яндекс Метрику, чтобы анализировать посещаемость и улучшать сайт. Аналитика загружается только с вашего согласия. <a href="/cookie/">Политика cookie</a> · <a href="/privacy/">Политика обработки ПД</a>
+      </p>
+      <div class="cookie-banner__actions">
+        <button type="button" class="btn btn--primary btn--sm" id="cookieAccept">Принять всё</button>
+        <button type="button" class="btn btn--outline btn--sm" id="cookieDecline">Только необходимые</button>
+      </div>
+    </div>
+  </div>
 
-  <!-- Yandex.Metrika counter -->
-  <script type="text/javascript">
-      (function(m,e,t,r,i,k,a){
-          m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
-          m[i].l=1*new Date();
-          for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
-          k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
-      })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=115221280', 'ym');
-
-      ym(115221280, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
-  </script>
-  <noscript><div><img src="https://mc.yandex.ru/watch/115221280" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
-  <!-- /Yandex.Metrika counter -->
+  <script src="script.js?v=20261224a"></script>
 </body>
 </html>

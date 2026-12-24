@@ -1,3 +1,22 @@
+/* ===== Fonts (локально, без Google Fonts) ===== */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url('/fonts/inter-cyrillic.woff2') format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url('/fonts/inter-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+20BD, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
 /* ===== Base ===== */
 * {
   box-sizing: border-box;
@@ -210,8 +229,9 @@ svg {
   font-size: 14.5px;
   font-weight: 500;
   color: #3a4656;
-  padding: 8px 13px;
+  padding: 8px 12px;
   border-radius: 999px;
+  white-space: nowrap;
   transition: color 0.2s, background 0.2s;
 }
 
@@ -1306,6 +1326,52 @@ svg {
   text-align: center;
 }
 
+.form__note a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+/* Чекбоксы согласий в форме */
+.form__group--consent {
+  gap: 6px;
+}
+
+.form__check {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 13px;
+  line-height: 1.45;
+  color: #4d5b6d;
+  cursor: pointer;
+}
+
+.form__check input[type="checkbox"] {
+  flex: 0 0 auto;
+  width: 17px;
+  height: 17px;
+  margin: 1px 0 0;
+  accent-color: var(--accent);
+  cursor: pointer;
+}
+
+.form__check input[type="checkbox"][aria-invalid="true"] {
+  outline: 2px solid #dc2626;
+  outline-offset: 2px;
+  border-radius: 3px;
+}
+
+.form__check a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.form__check a:hover {
+  color: var(--accent-dark);
+}
+
 .form-success {
   background: #ecfdf5;
   color: #065f46;
@@ -1475,10 +1541,47 @@ svg {
   color: #8fa7c4;
 }
 
+.footer__legal {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 18px;
+  margin-top: 14px;
+  font-size: 12.5px;
+  line-height: 1.5;
+}
+
+.footer__legal a,
+.footer__link-btn {
+  color: #8fa7c4;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  transition: color 0.2s;
+}
+
+.footer__legal a:hover,
+.footer__link-btn:hover {
+  color: #ffffff;
+}
+
+.footer__link-btn {
+  background: none;
+  border: 0;
+  padding: 0;
+  font-family: inherit;
+  font-size: inherit;
+  cursor: pointer;
+}
+
 /* ===== Tablet ===== */
 @media (max-width: 1220px) {
   .header__phone {
     display: none;
+  }
+
+  .nav a {
+    padding: 8px 10px;
+    font-size: 14px;
   }
 }
 
@@ -1526,7 +1629,7 @@ svg {
   }
 }
 
-@media (max-width: 920px) {
+@media (max-width: 1020px) {
   .header__inner {
     height: 68px;
   }
@@ -2606,5 +2709,85 @@ svg {
 
   .case-stat__value {
     font-size: 32px;
+  }
+}
+
+/* ===== Cookie banner ===== */
+.cookie-banner {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 200;
+  padding: 14px 0 max(14px, env(safe-area-inset-bottom));
+  background: rgba(22, 50, 81, 0.97);
+  color: #ffffff;
+  box-shadow: 0 -10px 30px rgba(16, 23, 32, 0.18);
+}
+
+.cookie-banner[hidden] {
+  display: none;
+}
+
+.cookie-banner__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+}
+
+.cookie-banner__text {
+  max-width: 720px;
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: #dbe7f5;
+}
+
+.cookie-banner__text a {
+  color: #ffffff;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.cookie-banner__text a:hover {
+  color: #93c5fd;
+}
+
+.cookie-banner__actions {
+  display: flex;
+  flex-shrink: 0;
+  gap: 8px;
+}
+
+.cookie-banner .btn--outline {
+  background: transparent;
+  color: #ffffff;
+  border-color: rgba(255, 255, 255, 0.45);
+}
+
+.cookie-banner .btn--outline:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+  border-color: #ffffff;
+}
+
+@media (max-width: 720px) {
+  .cookie-banner {
+    padding-top: 12px;
+  }
+
+  .cookie-banner__inner {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+  }
+
+  .cookie-banner__actions {
+    flex-direction: column;
+  }
+
+  .cookie-banner__actions .btn {
+    width: 100%;
+    white-space: normal;
   }
 }
